@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440">
+<rect width="1100" height="440" fill="#14213D" />
+<circle cx="760" cy="120" r="74" fill="#F4EFE6" />
+<circle cx="794" cy="100" r="68" fill="#14213D" />
+<circle cx="180" cy="70" r="3.5" fill="#F2B84B" />
+<circle cx="300" cy="140" r="3" fill="#F4EFE6" />
+<circle cx="420" cy="60" r="4" fill="#F2B84B" />
+<circle cx="240" cy="210" r="3" fill="#F4EFE6" />
+<circle cx="560" cy="150" r="3.5" fill="#F2B84B" />
+<circle cx="980" cy="200" r="3" fill="#F4EFE6" />
+<circle cx="920" cy="60" r="3" fill="#F2B84B" />
+<rect x="0" y="330" width="1100" height="110" fill="#F4EFE6" fill-opacity="0.12" />
+<line x1="720" y1="352" x2="820" y2="352" stroke="#F2B84B" stroke-width="3" />
+<line x1="736" y1="376" x2="804" y2="376" stroke="#F2B84B" stroke-width="3" stroke-opacity="0.7" />
+<line x1="750" y1="400" x2="790" y2="400" stroke="#F2B84B" stroke-width="3" stroke-opacity="0.45" />
+<polygon points="470,170 470,322 560,322" fill="#F4EFE6" />
+<path d="M448 324 L582 324 L560 346 L470 346 Z" fill="#F4EFE6" />
+</svg>

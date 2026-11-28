@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440">
+<rect width="1100" height="440" fill="#F6E3D0" />
+<circle cx="550" cy="250" r="140" fill="#D9632B" />
+<rect x="0" y="300" width="1100" height="140" fill="#1B2A41" />
+<path d="M0 340 Q50 324 100 340 T200 340 T300 340 T400 340 T500 340 T600 340 T700 340 T800 340 T900 340 T1000 340 T1100 340 T1200 340" fill="none" stroke="#F6E3D0" stroke-width="3" stroke-opacity="0.5" />
+<path d="M0 385 Q50 369 100 385 T200 385 T300 385 T400 385 T500 385 T600 385 T700 385 T800 385 T900 385 T1000 385 T1100 385 T1200 385" fill="none" stroke="#F6E3D0" stroke-width="3" stroke-opacity="0.35" />
+<line x1="560" y1="110" x2="560" y2="290" stroke="#1B2A41" stroke-width="5" />
+<polygon points="568,120 568,290 650,290" fill="#1B2A41" />
+<polygon points="552,145 552,290 490,290" fill="#1B2A41" />
+<path d="M480 290 L660 290 L636 316 L504 316 Z" fill="#F6E3D0" />
+</svg>

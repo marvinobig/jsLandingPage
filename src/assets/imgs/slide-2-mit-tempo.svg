@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440">
+<rect width="1100" height="440" fill="#D6E6F2" />
+<circle cx="880" cy="100" r="50" fill="#E8833A" />
+<polygon points="400,50 400,310 640,310" fill="#0F2A43" />
+<polygon points="670,140 670,310 780,310" fill="#E8833A" />
+<rect x="0" y="320" width="1100" height="120" fill="#0F2A43" />
+<path d="M0 365 Q50 349 100 365 T200 365 T300 365 T400 365 T500 365 T600 365 T700 365 T800 365 T900 365 T1000 365 T1100 365 T1200 365" fill="none" stroke="#D6E6F2" stroke-width="3" stroke-opacity="0.5" />
+<path d="M0 408 Q50 392 100 408 T200 408 T300 408 T400 408 T500 408 T600 408 T700 408 T800 408 T900 408 T1000 408 T1100 408 T1200 408" fill="none" stroke="#D6E6F2" stroke-width="3" stroke-opacity="0.35" />
+<path d="M350 310 L820 310 L780 338 L390 338 Z" fill="#D6E6F2" />
+</svg>
