@@ -1,54 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>JavaScript Powered Landing Page</title>
 
-    <link href="./src/css/output.css" rel="stylesheet">
+    <link href="./src/css/output.css" rel="stylesheet" />
     <script src="./src/script/slide.js" defer></script>
     <script src="./src/script/darkmode.js" defer></script>
-</head>
-<body>
-    <nav>
-        <h1>nordlicht</h1>
-        <button type="button" id="dl-modus">
-            <div>
-                <img src="./src/assets/icons/icon-mond.svg" alt="mond">
-            </div>
-            <span>Dunkel</span>
+  </head>
+  <body class="flex flex-col items-center">
+    <div class="mx-auto w-full max-w-200 p-2">
+      <nav class="flex gap-4 justify-between items-center py-5">
+        <h1 class="capitalize text-2xl font-bold">nordlicht</h1>
+        <button
+          type="button"
+          id="dl-modus"
+          class="flex gap-3 items-center justify-between p-4 capitalize border rounded-4xl font-bold w-full max-w-30"
+        >
+          <div>
+            <img src="./src/assets/icons/icon-mond.svg" alt="mond" />
+          </div>
+          <span>dunkel</span>
         </button>
-    </nav>
-    <main>
+      </nav>
+      <main>
         <section id="slideshow">
+          <div>
+            <p class="text-stone-700 uppercase">segelschuhe an der küste</p>
+            <h2 class="text-[50px] font-bold capitalize">
+              segeln lernen, schritt für schritt.
+            </h2>
+            <p class="text-stone-700 capitalize">
+              Kurse für Einsteiger, Aufbaukurse und Nachttörns auf der Ostsee.
+            </p>
+          </div>
+          <div id="slides" class="relative">
+            <img class="w-full rounded-lg" src="./src/assets/imgs/slide-1-sonnenaufgang.svg" alt="folie" />
+          
+            <button id="linke-pfeil-container" type="button" aria-label="Zurück"
+              class="absolute left-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white">
+              <img src="./src/assets/icons/icon-pfeil-links.svg" alt="" />
+            </button>
+          
+            <button id="rechte-pfeil-container" type="button" aria-label="Weiter"
+              class="absolute right-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white">
+              <img src="./src/assets/icons/icon-pfeil-rechts.svg" alt="" />
+            </button>
+          </div>
+          <div>
             <div>
-                <p>segelschuhe an der küste</p>
-                <h2>Segeln lernen, Schritt für Schritt.</h2>
-                <p>Kurse für Einsteiger, Aufbaukurse und Nachttörns auf der Ostsee.</p>
+              <h3 id="folientitle" class="font-bold text-[22px] capitalize">sonnenaufgang</h3>
+              <p id="folientext" class="text-stone-700 capitalize">
+                Curabitur tincidunt, felis a elementum tincidunt, ex felis
+                fermentum dui, eget pulvinar arcu eros eu eros.
+              </p>
             </div>
-            <div id="slides">
-                <div class="pfeil-container">
-                    <img src="./src/assets/icons/icon-pfeil-links.svg" alt="Züruck Pfeil">
-                </div>
-                <img src="" alt="">
-                <div class="pfeil-container">
-                    <img src="./src/assets/icons/icon-pfeil-rechts.svg" alt="Nächster Pfeil">
-                </div>
+            <div
+              id="schiebanzeige"
+              class="flex gap-4 items-center h-auto w-fit"
+            >
+              <span class="bg-black h-full w-50 px-5 rounded-lg"></span>
+              <span class="bg-stone-300 h-full w-50 px-5 rounded-lg"></span>
+              <span class="bg-stone-300 h-full w-50 px-5 rounded-lg"></span>
             </div>
-            <div>
-                <div>
-                    <h3 class="folientitle"></h3>
-                    <p class="folientext"></p>
-                </div>
-                <div class="schiebanzeige">
-                    
-                </div>
-            </div>
+          </div>
         </section>
-    </main>
-    <footer>
-        <p>[DEINE ADRESSE]</p>
-        <p>[DEINE E-MAIL]</p>
-    </footer>
-</body>
+      </main>
+      <footer class="flex gap-4 py-5 uppercase text-stone-700">
+        <p>[deine adresse]</p>
+        <p>[deine email]</p>
+      </footer>
+    </div>
+  </body>
 </html>
