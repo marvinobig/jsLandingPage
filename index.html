@@ -16,10 +16,10 @@
         <button
           type="button"
           id="dl-modus"
-          class="flex gap-3 items-center justify-between p-4 capitalize border rounded-4xl font-bold w-full max-w-30 bg-white border-slate-300 dark:bg-slate-800 dark:border-slate-600"
+          class="flex gap-3 items-center justify-between p-4 capitalize border rounded-4xl font-bold w-fit bg-white border-slate-300 dark:bg-slate-800 dark:border-slate-600 cursor-pointer"
         >
           <div>
-            <img src="./src/assets/icons/icon-mond.svg" alt="mond" />
+            <img class="dark:invert" src="./src/assets/icons/icon-mond.svg" alt="mond" />
           </div>
           <span>dunkel</span>
         </button>
@@ -27,11 +27,11 @@
       <main>
         <section id="slideshow">
           <div>
-            <p class="text-stone-700 uppercase">segelschuhe an der küste</p>
+            <p class="text-stone-700 dark:text-stone-300 uppercase">segelschuhe an der küste</p>
             <h2 class="text-[50px] font-bold capitalize">
               segeln lernen, schritt für schritt.
             </h2>
-            <p class="text-stone-700 capitalize">
+            <p class="text-stone-700 dark:text-stone-300 capitalize">
               Kurse für Einsteiger, Aufbaukurse und Nachttörns auf der Ostsee.
             </p>
           </div>
@@ -39,19 +39,19 @@
             <img class="w-full rounded-lg" src="./src/assets/imgs/slide-1-sonnenaufgang.svg" alt="folie" />
           
             <button id="linke-pfeil-container" type="button" aria-label="Zurück"
-              class="absolute left-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white">
+              class="absolute left-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white cursor-pointer">
               <img src="./src/assets/icons/icon-pfeil-links.svg" alt="" />
             </button>
           
             <button id="rechte-pfeil-container" type="button" aria-label="Weiter"
-              class="absolute right-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white">
+              class="absolute right-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white cursor-pointer">
               <img src="./src/assets/icons/icon-pfeil-rechts.svg" alt="" />
             </button>
           </div>
           <div>
             <div>
               <h3 id="folientitle" class="font-bold text-[22px] capitalize">sonnenaufgang</h3>
-              <p id="folientext" class="text-stone-700 capitalize">
+              <p id="folientext" class="text-stone-700 dark:text-stone-300 capitalize">
                 Curabitur tincidunt, felis a elementum tincidunt, ex felis
                 fermentum dui, eget pulvinar arcu eros eu eros.
               </p>
@@ -67,7 +67,7 @@
           </div>
         </section>
       </main>
-      <footer class="flex gap-4 py-5 uppercase text-stone-700">
+      <footer class="flex gap-4 py-5 uppercase text-stone-700 dark:text-stone-300">
         <p>[deine adresse]</p>
         <p>[deine email]</p>
       </footer>
