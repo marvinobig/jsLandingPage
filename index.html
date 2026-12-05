@@ -10,11 +10,11 @@
     <script src="./src/script/darkmode.js" defer></script>
   </head>
   <body
-    class="flex flex-col items-center bg-stone-50 text-slate-900 dark:bg-slate-900 dark:text-stone-100"
+    class="bg-stone-50 text-slate-900 dark:bg-slate-900 dark:text-stone-100 font-sans antialiased transition-colors duration-300"
   >
-    <div class="mx-auto w-full max-w-200 px-4">
+    <div class="flex flex-col min-h-screen mx-auto w-full max-w-300 px-4">
       <nav class="flex gap-4 justify-between items-center py-5">
-        <h1 class="capitalize text-2xl font-bold">nordlicht</h1>
+        <h1 class="capitalize text-3xl font-bold">nordlicht</h1>
         <button
           type="button"
           id="dl-modus"
@@ -30,22 +30,23 @@
           <span>dunkel</span>
         </button>
       </nav>
-      <main>
-        <section id="slideshow">
+      <main class="w-full">
+        <section id="slideshow" class="my-5">
           <div>
-            <p class="text-stone-700 dark:text-stone-300 uppercase">
+            <p class="text-stone-700 dark:text-stone-300 text-2xl uppercase">
               segelschuhe an der küste
             </p>
-            <h2 class="text-[50px] font-bold capitalize">
+            <h2 class="text-8xl font-bold capitalize my-3">
               segeln lernen, schritt für schritt.
             </h2>
-            <p class="text-stone-700 dark:text-stone-300 capitalize">
+            <p class="text-stone-700 dark:text-stone-300 text-2xl capitalize">
               Kurse für Einsteiger, Aufbaukurse und Nachttörns auf der Ostsee.
             </p>
           </div>
-          <div id="slides" class="relative">
-            <img id="folie"
-              class="w-full rounded-lg"
+          <div id="slides" class="relative my-12">
+            <img
+              id="folie"
+              class="w-full rounded-3xl"
               src="./src/assets/imgs/slide-1-sonnenaufgang.svg"
               alt="folie"
             />
@@ -54,7 +55,7 @@
               id="linke-pfeil-container"
               type="button"
               aria-label="Zurück"
-              class="absolute left-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white cursor-pointer"
+              class="absolute left-5 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white cursor-pointer"
             >
               <img src="./src/assets/icons/icon-pfeil-links.svg" alt="" />
             </button>
@@ -63,37 +64,34 @@
               id="rechte-pfeil-container"
               type="button"
               aria-label="Weiter"
-              class="absolute right-5 top-1/2 -translate-y-1/2 p-2 border rounded-full bg-white cursor-pointer"
+              class="absolute right-5 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white cursor-pointer"
             >
               <img src="./src/assets/icons/icon-pfeil-rechts.svg" alt="" />
             </button>
           </div>
           <div>
-            <div>
-              <h3 id="folientitle" class="font-bold text-[22px] capitalize">
+            <div class="flex gap-6 items-center justify-between">
+              <h3 id="folientitle" class="font-bold text-3xl mb-2 capitalize">
                 sonnenaufgang
               </h3>
+              <div
+                id="schiebanzeige"
+                class="flex gap-4 items-center h-auto w-fit"
+              ></div>
+            </div>
+            <div>
               <p
                 id="folientext"
-                class="text-stone-700 dark:text-stone-300 capitalize"
+                class="text-stone-700 dark:text-stone-300 text-2xl capitalize"
               >
-                Curabitur tincidunt, felis a elementum tincidunt, ex felis
-                fermentum dui, eget pulvinar arcu eros eu eros.
+                Der Einsteigerkurs startet früh, wenn das Wasser noch ruhig ist.
               </p>
-            </div>
-            <div
-              id="schiebanzeige"
-              class="flex gap-4 items-center h-auto w-fit"
-            >
-              <span class="bg-black h-full w-50 px-5 rounded-lg"></span>
-              <span class="bg-stone-300 h-full w-50 px-5 rounded-lg"></span>
-              <span class="bg-stone-300 h-full w-50 px-5 rounded-lg"></span>
             </div>
           </div>
         </section>
       </main>
       <footer
-        class="flex gap-4 py-5 uppercase text-stone-700 dark:text-stone-300"
+        class="flex gap-4 py-5 uppercase text-stone-700 dark:text-stone-300 text-2xl mt-auto"
       >
         <p>[deine adresse]</p>
         <p>[deine email]</p>
