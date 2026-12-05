@@ -30,7 +30,7 @@ function folienDaten(folienArray, folienNum, folienData) {
 function erstelleAnzeige() {
     folien.forEach(() => {
         const punkt = document.createElement("span");
-        punkt.classList.add("h-3", "w-3", "rounded-full", "transition-all", "duration-300", "motion-reduce:transition-none", "dark:bg-white");
+        punkt.classList.add("h-3", "w-3", "rounded-full", "transition-all", "duration-300", "motion-reduce:transition-none");
         schiebAnzeige.appendChild(punkt);
     });
 }
@@ -41,6 +41,7 @@ function aktualisiereAnzeige() {
     punkte.forEach((punkt, index) => {
         punkt.classList.toggle("px-5", index === folienNum);
         punkt.classList.toggle("bg-black", index === folienNum);
+        punkt.classList.toggle("dark:bg-white", index === folienNum);
         punkt.classList.toggle("bg-stone-300", index !== folienNum);
     });
 }
