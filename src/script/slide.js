@@ -30,7 +30,7 @@ function folienDaten(folienArray, folienNum, folienData) {
 function erstelleAnzeige() {
     folien.forEach(() => {
         const punkt = document.createElement("span");
-        punkt.classList.add("h-3", "w-3", "rounded-full", "transition-all", "duration-300", "motion-reduce:transition-none");
+        punkt.classList.add("h-3", "w-3", "rounded-full", "transition-all", "duration-300", "motion-reduce:transition-none", "dark:bg-white");
         schiebAnzeige.appendChild(punkt);
     });
 }
